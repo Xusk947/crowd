@@ -1,0 +1,136 @@
+# ==========================================
+# ROOT LEVEL IGNORES
+# ==========================================
+
+# Environment files (everywhere)
+**/.env
+**/.env.*
+!**/.env.example
+!**/env.example
+.env
+.env.*
+!.env.example
+!env.example
+
+# IDE/Editor files (everywhere)
+**/.idea/
+**/.vscode/
+**/.windsurf/
+.idea/
+.vscode/
+.windsurf/
+*.swp
+*~
+*.sublime-workspace
+*.sublime-project
+
+# OS files (everywhere)
+**/.DS_Store
+**/Thumbs.db
+.DS_Store
+Thumbs.db
+
+# Git subdirectories (prevent nested repos)
+backend/.git/
+frontend/.git/
+
+# Docker
+docker-compose.override.yml
+
+# ==========================================
+# BACKEND (Go) IGNORES
+# ==========================================
+
+# Go build artifacts
+backend/bin/
+backend/build/
+backend/dist/
+backend/tmp/
+backend/*.exe
+backend/*.exe~
+backend/*.dll
+backend/*.so
+backend/*.dylib
+backend/*.test
+backend/*.out
+backend/app.exe
+
+# Go modules
+backend/vendor/
+
+# SQLC generated code (if needed, uncomment)
+# backend/db/gen/
+
+# Database files
+*.db
+
+# Logs
+*.log
+
+# Test coverage
+backend/coverage.out
+
+# ==========================================
+# FRONTEND (Next.js) IGNORES
+# ==========================================
+
+# Dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.*
+frontend/.yarn/*
+!frontend/.yarn/patches
+!frontend/.yarn/plugins
+!frontend/.yarn/releases
+!frontend/.yarn/versions
+
+# Testing
+frontend/coverage/
+frontend/.nyc_output/
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Production
+frontend/dist/
+
+# Debug logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# TypeScript
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# Vercel
+frontend/.vercel
+
+# Misc
+frontend/*.pem
+
+# ==========================================
+# GLOBAL PATTERNS (all subdirectories)
+# ==========================================
+
+# Logs everywhere
+**/*.log
+
+# Environment files everywhere
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# IDE files everywhere
+**/.idea/
+**/.vscode/
+**/.windsurf/
+
+# OS files everywhere
+**/.DS_Store
+**/Thumbs.db

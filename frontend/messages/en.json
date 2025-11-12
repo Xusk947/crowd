@@ -1,0 +1,236 @@
+{
+  "HomePage": {
+    "title": "To get started, edit the page.tsx file.",
+    "description": "Looking for a starting point or more instructions? Head over to",
+    "templates": "Templates",
+    "or": "or the",
+    "learning": "Learning",
+    "center": "center.",
+    "deployNow": "Deploy Now",
+    "documentation": "Documentation",
+    "createApiTitle": "Create New API",
+    "createApiDescription": "Import from Swagger or create manually - all in one place"
+  },
+  "Header": {
+    "title": "Crown",
+    "createApi": "Create API",
+    "viewApis": "View APIs",
+    "apiKeys": "API Keys"
+  },
+  "Wallet": {
+    "authenticating": "Authenticating...",
+    "selectWallet": "Select Wallet"
+  },
+  "ApiList": {
+    "title": "Available APIs",
+    "subtitle": "Explore and discover APIs from our marketplace",
+    "owner": "Owner",
+    "baseUrl": "Base URL",
+    "documentation": "Documentation",
+    "created": "Created",
+    "noMoreApis": "No more APIs to load",
+    "noApis": "No APIs available",
+    "noApisDescription": "Start by creating your first API to get started",
+    "searchPlaceholder": "Search APIs (min 3 characters)...",
+    "noResults": "No APIs found matching your search",
+    "noDescription": "No description provided",
+    "loading": "Loading..."
+  },
+  "ApiMethod": {
+    "title": "Create API Method",
+    "description": "Define a new API endpoint"
+  },
+  "ApiDetail": {
+    "editButton": "Edit API",
+    "basicInfo": "Basic Information",
+    "baseUrl": "Base URL",
+    "documentation": "Documentation",
+    "owner": "Owner",
+    "you": "You",
+    "tags": "Tags",
+    "authentication": "Authentication",
+    "created": "Created",
+    "updated": "Updated",
+    "viewOnlyMessage": "You are viewing this API in read-only mode. Only the owner can edit it.",
+    "methods": "API Methods"
+  },
+  "Common": {
+    "success": "Success",
+    "error": "An error occurred",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "reset": "Reset",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back"
+  },
+  "ApiKeys": {
+    "title": "API Keys",
+    "description": "Create and manage API keys for automated access and LLM agents",
+    "create": "Create New Key",
+    "createNew": "Create New API Key",
+    "keyName": "Key Name",
+    "keyNamePlaceholder": "My LLM Agent Key",
+    "createButton": "Create Key",
+    "creating": "Creating...",
+    "cancel": "Cancel",
+    "tokenCreated": "API Key Created Successfully!",
+    "saveWarning": " Save this token now! You won't be able to see it again.",
+    "dismiss": "I've saved it",
+    "noKeys": "No API keys yet. Create one to get started!",
+    "active": "Active",
+    "inactive": "Inactive",
+    "created": "Created",
+    "lastUsed": "Last used",
+    "neverUsed": "Never used",
+    "deleteConfirm": "Are you sure you want to delete this API key?",
+    "loginRequired": "Please login to manage API keys",
+    "errors": {
+      "nameRequired": "Please enter a name for the API key",
+      "createFailed": "Failed to create API key"
+    },
+    "usage": {
+      "title": "How to Use",
+      "headers": "Supported Headers:",
+      "example": "Example Request:"
+    },
+    "mcp": {
+      "title": "MCP Server Configuration",
+      "description": "Configure your AI IDE to use this API marketplace via MCP protocol",
+      "selectKey": "Select API Key",
+      "selectKeyPlaceholder": "Choose an API key for MCP authentication",
+      "noKeysAvailable": "No API keys available. Create one first.",
+      "configTitle": "Configuration for your IDE",
+      "configDescription": "Add this configuration to your IDE's MCP settings file:",
+      "copied": "Copied to clipboard!",
+      "copyConfig": "Copy Configuration",
+      "instructions": {
+        "title": "Setup Instructions",
+        "step1": "Create an API key above if you haven't already",
+        "step2": "Copy the API key token when it's displayed (you'll only see it once)",
+        "step3": "Copy the configuration below",
+        "step4": "Replace 'sk_your_api_key_here' with your actual API key token",
+        "step5": "Add the configuration to your IDE's MCP settings file",
+        "cursor": "For Cursor: Open Settings → Features → Enable MCP",
+        "vscode": "For VS Code: Install MCP extension and configure",
+        "windsurf": "For Windsurf: Add to mcp_config.json"
+      }
+    }
+  },
+  "adapter": {
+    "signMessage": "Sign Message"
+  },
+  "TestX402": {
+    "title": "x402 Paid API Testing",
+    "description": "Test paid API calls using Solana micropayments",
+    "walletStatus": "Wallet Status",
+    "notConnected": "Not Connected",
+    "request": "Request",
+    "getDescription": "Costs 0.00005 USDC",
+    "postDescription": "Costs 0.0001 USDC",
+    "makeGetRequest": "Make GET Request",
+    "makePostRequest": "Make POST Request",
+    "processing": "Processing...",
+    "walletNotConnected": "Please connect your wallet first",
+    "unknownError": "An unknown error occurred",
+    "howItWorks": "How x402 Works",
+    "step1": "Client requests a paid endpoint",
+    "step2": "Server returns 402 Payment Required with payment details",
+    "step3": "Client creates and signs a USDC transaction",
+    "step4": "Client retries the request with X-Payment header",
+    "step5": "Server verifies payment and returns the data"
+  },
+  "EditApiForm": {
+    "deleteApi": "Delete API",
+    "updating": "Updating...",
+    "updateApi": "Update API",
+    "jsonPreviewTitle": "Complete API JSON Preview",
+    "hide": "Hide",
+    "show": "Show",
+    "deleteConfirmTitle": "Are you sure?",
+    "deleteConfirmDescription": "This action cannot be undone. This will permanently delete the API \"{name}\" and all its methods.",
+    "methodDialogTitleEdit": "Edit API Method",
+    "methodDialogTitleAdd": "Add API Method",
+    "updateMethod": "Update Method",
+    "addMethod": "Add Method",
+    "validation": {
+      "nameMin": "Name must be at least 2 characters",
+      "nameMax": "Name must be at most 50 characters",
+      "invalidUrl": "Please enter a valid URL",
+      "descriptionMax": "Description is too long",
+      "invalidDocUrl": "Please enter a valid documentation URL",
+      "tagsRegex": "Tags must contain only English letters, numbers, spaces, hyphens and underscores",
+      "tagMin": "Tag must be at least 2 characters",
+      "tagsMin": "Please add at least one tag",
+      "tagsMax": "You can add up to 5 tags"
+    },
+    "toast": {
+      "enterSwaggerUrl": "Please enter a Swagger URL",
+      "swaggerParseError": "Failed to parse Swagger specification",
+      "swaggerImported": "Imported {count} methods from Swagger",
+      "methodRemoved": "Method removed",
+      "methodUpdated": "Method updated",
+      "methodAdded": "Method added",
+      "addMethodError": "Please add at least one API method",
+      "updateSuccess": "API updated successfully!",
+      "updateSuccessDescription": "The API '{name}' has been updated with {count} methods.",
+      "deleteSuccess": "API deleted successfully!",
+      "deleteFailed": "Failed to delete API"
+    }
+  },
+  "EditApiPage": {
+    "title": "Edit API",
+    "description": "Update your API configuration and methods"
+  },
+  "ApiBasicInfo": {
+    "title": "API Details",
+    "description": "Basic information about your API",
+    "nameLabel": "API Name",
+    "namePlaceholder": "e.g., My Awesome API",
+    "nameDescription": "A short and descriptive name for your API.",
+    "baseUrlLabel": "Base URL",
+    "baseUrlPlaceholder": "https://api.example.com/v1",
+    "baseUrlDescription": "The main endpoint for your API.",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Describe what your API does...",
+    "descriptionDescription": "A brief summary of your API's functionality.",
+    "documentationUrlLabel": "Documentation URL",
+    "documentationUrlPlaceholder": "https://docs.example.com",
+    "documentationUrlDescription": "A link to your API's documentation.",
+    "tagsLabel": "Tags",
+    "tagsPlaceholder": "Add tags...",
+    "tagsDescription": "Add relevant tags to categorize your API (up to 5)."
+  },
+  "ApiAuthentication": {
+    "title": "Authentication",
+    "description": "Configure authentication for your API",
+    "authTypeLabel": "Authentication Type",
+    "authTypePlaceholder": "Select authentication type",
+    "authTypeDescription": "Choose the authentication method required by your API",
+    "authTypeNone": "None",
+    "authTypeBearer": "Bearer Token",
+    "authTypeBasic": "Basic Auth",
+    "authTypeApiKey": "API Key",
+    "authTypeOAuth2": "OAuth 2.0",
+    "headerNameLabel": "Header Name",
+    "headerNamePlaceholder": "X-API-Key",
+    "headerNameDescription": "The header name for the API key",
+    "tokenLabel": "Token",
+    "credentialsLabel": "Credentials (username:password)",
+    "apiKeyLabel": "API Key",
+    "oauthTokenLabel": "OAuth Token",
+    "authValuePlaceholder": "Enter authentication value",
+    "authValueDescription": "This will be used for testing API calls"
+  },
+  "SwaggerImportSection": {
+    "title": "Import from Swagger",
+    "description": "For automatic import, paste your Swagger/OpenAPI specification URL"
+  },
+  "MethodsSection": {
+    "title": "API Methods ({count})",
+    "description": "Add and configure methods for your API",
+    "addManually": "Add Manually",
+    "noMethods": "No methods added yet. Click \"Add Method\" to get started."
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "HomePage": {
+    "title": "Чтобы начать, отредактируйте файл page.tsx.",
+    "description": "Ищете отправную точку или дополнительные инструкции? Перейдите к",
+    "templates": "Шаблонам",
+    "or": "или к",
+    "learning": "Обучающему",
+    "center": "центру.",
+    "deployNow": "Развернуть сейчас",
+    "documentation": "Документация",
+    "createApiTitle": "Создать новый API",
+    "createApiDescription": "Импортируйте из Swagger или создайте вручную - всё в одном месте"
+  },
+  "Header": {
+    "title": "Crown",
+    "createApi": "Создать API",
+    "viewApis": "Посмотреть API",
+    "apiKeys": "API Ключи"
+  },
+  "Wallet": {
+    "authenticating": "Аутентификация...",
+    "selectWallet": "Выбрать кошелек",
+    "connect": "Подключить кошелек",
+    "disconnect": "Отключить"
+  },
+  "ApiList": {
+    "title": "Доступные API",
+    "subtitle": "Исследуйте и открывайте API из нашего маркетплейса",
+    "owner": "Владелец",
+    "baseUrl": "Базовый URL",
+    "documentation": "Документация",
+    "created": "Создано",
+    "noMoreApis": "Больше нет API для загрузки",
+    "noApis": "Нет доступных API",
+    "noApisDescription": "Начните с создания вашего первого API",
+    "searchPlaceholder": "Поиск API (минимум 3 символа)...",
+    "noResults": "Не найдено API, соответствующих вашему запросу",
+    "noDescription": "Описание не предоставлено",
+    "loading": "Загрузка..."
+  },
+  "ApiMethod": {
+    "title": "Создать метод API",
+    "description": "Определить новую конечную точку API"
+  },
+  "ApiDetail": {
+    "editButton": "Редактировать API",
+    "basicInfo": "Основная информация",
+    "baseUrl": "Базовый URL",
+    "documentation": "Документация",
+    "owner": "Владелец",
+    "you": "Вы",
+    "tags": "Теги",
+    "authentication": "Аутентификация",
+    "created": "Создано",
+    "updated": "Обновлено",
+    "viewOnlyMessage": "Вы просматриваете этот API в режиме только для чтения. Только владелец может его редактировать.",
+    "methods": "Методы API"
+  },
+  "Common": {
+    "success": "Успешно",
+    "error": "Произошла ошибка",
+    "submit": "Отправить",
+    "cancel": "Отмена",
+    "reset": "Сбросить",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "back": "Назад"
+  },
+  "ApiKeys": {
+    "title": "API Ключи",
+    "description": "Создавайте и управляйте API ключами для автоматического доступа и LLM агентов",
+    "create": "Создать новый ключ",
+    "createNew": "Создать новый API ключ",
+    "keyName": "Название ключа",
+    "keyNamePlaceholder": "Мой ключ для LLM агента",
+    "createButton": "Создать ключ",
+    "creating": "Создание...",
+    "cancel": "Отмена",
+    "tokenCreated": "API ключ успешно создан!",
+    "saveWarning": " Сохраните токен сейчас! Вы больше не сможете его увидеть.",
+    "dismiss": "Я сохранил",
+    "noKeys": "Нет API ключей. Создайте первый!",
+    "active": "Активен",
+    "inactive": "Неактивен",
+    "created": "Создан",
+    "lastUsed": "Последнее использование",
+    "neverUsed": "Не использовался",
+    "deleteConfirm": "Вы уверены, что хотите удалить этот API ключ?",
+    "loginRequired": "Пожалуйста, войдите для управления API ключами",
+    "errors": {
+      "nameRequired": "Пожалуйста, введите название для API ключа",
+      "createFailed": "Не удалось создать API ключ"
+    },
+    "usage": {
+      "title": "Как использовать",
+      "headers": "Поддерживаемые заголовки:",
+      "example": "Пример запроса:"
+    },
+    "mcp": {
+      "title": "Конфигурация MCP сервера",
+      "description": "Настройте вашу AI IDE для использования этого API маркетплейса через протокол MCP",
+      "selectKey": "Выберите API ключ",
+      "selectKeyPlaceholder": "Выберите API ключ для аутентификации MCP",
+      "noKeysAvailable": "Нет доступных API ключей. Сначала создайте один.",
+      "configTitle": "Конфигурация для вашей IDE",
+      "configDescription": "Добавьте эту конфигурацию в файл настроек MCP вашей IDE:",
+      "copied": "Скопировано в буфер обмена!",
+      "copyConfig": "Копировать конфигурацию",
+      "instructions": {
+        "title": "Инструкции по настройке",
+        "step1": "Создайте API ключ выше, если еще не сделали этого",
+        "step2": "Скопируйте токен API ключа когда он отобразится (вы увидите его только один раз)",
+        "step3": "Скопируйте конфигурацию ниже",
+        "step4": "Замените 'sk_your_api_key_here' на ваш настоящий токен API ключа",
+        "step5": "Добавьте конфигурацию в файл настроек MCP вашей IDE",
+        "cursor": "Для Cursor: Откройте Settings → Features → Enable MCP",
+        "vscode": "Для VS Code: Установите расширение MCP и настройте",
+        "windsurf": "Для Windsurf: Добавьте в mcp_config.json"
+      }
+    }
+  },
+  "TestX402": {
+    "title": "Тестирование платных API x402",
+    "description": "Тестируйте платные API вызовы используя микроплатежи Solana",
+    "walletStatus": "Статус кошелька",
+    "notConnected": "Не подключен",
+    "request": "Запрос",
+    "getDescription": "Стоимость 0.00005 USDC",
+    "postDescription": "Стоимость 0.0001 USDC",
+    "makeGetRequest": "Сделать GET запрос",
+    "makePostRequest": "Сделать POST запрос",
+    "processing": "Обработка...",
+    "walletNotConnected": "Пожалуйста, сначала подключите кошелек",
+    "unknownError": "Произошла неизвестная ошибка",
+    "howItWorks": "Как работает x402",
+    "step1": "Клиент запрашивает платный эндпоинт",
+    "step2": "Сервер возвращает 402 Payment Required с деталями оплаты",
+    "step3": "Клиент создает и подписывает USDC транзакцию",
+    "step4": "Клиент повторяет запрос с заголовком X-Payment",
+    "step5": "Сервер верифицирует платеж и возвращает данные"
+  },
+  "EditApiForm": {
+    "deleteApi": "Удалить API",
+    "updating": "Обновление...",
+    "updateApi": "Обновить API",
+    "jsonPreviewTitle": "Полный JSON предпросмотр API",
+    "hide": "Скрыть",
+    "show": "Показать",
+    "deleteConfirmTitle": "Вы уверены?",
+    "deleteConfirmDescription": "Это действие нельзя отменить. Это навсегда удалит API \"{name}\" и все его методы.",
+    "methodDialogTitleEdit": "Редактировать метод API",
+    "methodDialogTitleAdd": "Добавить метод API",
+    "updateMethod": "Обновить метод",
+    "addMethod": "Добавить метод",
+    "validation": {
+      "nameMin": "Имя должно содержать минимум 2 символа",
+      "nameMax": "Имя должно содержать максимум 50 символов",
+      "invalidUrl": "Пожалуйста, введите корректный URL",
+      "descriptionMax": "Описание слишком длинное",
+      "invalidDocUrl": "Пожалуйста, введите корректный URL документации",
+      "tagsRegex": "Теги должны содержать только английские буквы, цифры, пробелы, дефисы и подчеркивания",
+      "tagMin": "Тег должен содержать минимум 2 символа",
+      "tagsMin": "Пожалуйста, добавьте хотя бы один тег",
+      "tagsMax": "Вы можете добавить до 5 тегов"
+    },
+    "toast": {
+      "enterSwaggerUrl": "Пожалуйста, введите Swagger URL",
+      "swaggerParseError": "Не удалось разобрать спецификацию Swagger",
+      "swaggerImported": "Импортировано {count} методов из Swagger",
+      "methodRemoved": "Метод удален",
+      "methodUpdated": "Метод обновлен",
+      "methodAdded": "Метод добавлен",
+      "addMethodError": "Пожалуйста, добавьте хотя бы один метод API",
+      "updateSuccess": "API успешно обновлен!",
+      "updateSuccessDescription": "API '{name}' был обновлен с {count} методами.",
+      "deleteSuccess": "API успешно удален!",
+      "deleteFailed": "Не удалось удалить API"
+    }
+  },
+  "EditApiPage": {
+    "title": "Редактировать API",
+    "description": "Обновите конфигурацию и методы вашего API"
+  },
+  "ApiBasicInfo": {
+    "title": "Детали API",
+    "description": "Основная информация о вашем API",
+    "nameLabel": "Название API",
+    "namePlaceholder": "например, Мой Замечательный API",
+    "nameDescription": "Короткое и описательное название для вашего API.",
+    "baseUrlLabel": "Базовый URL",
+    "baseUrlPlaceholder": "https://api.example.com/v1",
+    "baseUrlDescription": "Основная конечная точка для вашего API.",
+    "descriptionLabel": "Описание",
+    "descriptionPlaceholder": "Опишите, что делает ваш API...",
+    "descriptionDescription": "Краткое описание функциональности вашего API.",
+    "documentationUrlLabel": "URL документации",
+    "documentationUrlPlaceholder": "https://docs.example.com",
+    "documentationUrlDescription": "Ссылка на документацию вашего API.",
+    "tagsLabel": "Теги",
+    "tagsPlaceholder": "Добавить теги...",
+    "tagsDescription": "Добавьте соответствующие теги для категоризации вашего API (до 5)."
+  },
+  "ApiAuthentication": {
+    "title": "Аутентификация",
+    "description": "Настройте аутентификацию для вашего API",
+    "authTypeLabel": "Тип аутентификации",
+    "authTypePlaceholder": "Выберите тип аутентификации",
+    "authTypeDescription": "Выберите метод аутентификации, требуемый вашим API",
+    "authTypeNone": "Нет",
+    "authTypeBearer": "Bearer Token",
+    "authTypeBasic": "Basic Auth",
+    "authTypeApiKey": "API Key",
+    "authTypeOAuth2": "OAuth 2.0",
+    "headerNameLabel": "Название заголовка",
+    "headerNamePlaceholder": "X-API-Key",
+    "headerNameDescription": "Название заголовка для API ключа",
+    "tokenLabel": "Токен",
+    "credentialsLabel": "Учетные данные (username:password)",
+    "apiKeyLabel": "API ключ",
+    "oauthTokenLabel": "OAuth токен",
+    "authValuePlaceholder": "Введите значение аутентификации",
+    "authValueDescription": "Это будет использоваться для тестирования API вызовов"
+  },
+  "adapter": {
+    "signMessage": "Sign Message"
+  },
+  "SwaggerImportSection": {
+    "title": "Импорт из Swagger",
+    "description": "Для автоматического импорта вставьте URL вашей спецификации Swagger/OpenAPI"
+  },
+  "MethodsSection": {
+    "title": "Методы API ({count})",
+    "description": "Добавьте и настройте методы для вашего API",
+    "addManually": "Добавить вручную",
+    "noMethods": "Методы еще не добавлены. Нажмите \"Добавить метод\" чтобы начать."
+  }
+}

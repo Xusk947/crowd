@@ -1,0 +1,942 @@
+basePath: /
+definitions:
+  apikeys.APIKeyLogResponse:
+    properties:
+      created_at:
+        type: string
+      endpoint:
+        type: string
+      id:
+        type: string
+      request_method:
+        type: string
+      response_time_ms:
+        type: integer
+      status_code:
+        type: integer
+    type: object
+  apikeys.APIKeyResponse:
+    properties:
+      created_at:
+        type: string
+      expires_at:
+        type: string
+      id:
+        type: string
+      is_active:
+        type: boolean
+      last_used:
+        type: string
+      name:
+        type: string
+      token:
+        type: string
+    type: object
+  apikeys.CreateAPIKeyRequest:
+    properties:
+      expires_at:
+        type: string
+      name:
+        type: string
+    type: object
+  auth.LoginWithSolanaWalletRequest:
+    properties:
+      network:
+        allOf:
+        - $ref: '#/definitions/auth.NetworkType'
+        enum:
+        - mainnet
+        - devnet
+        - testnet
+        example: devnet
+      nonce:
+        example: random_nonce_string
+        type: string
+      signature:
+        example: base64_encoded_signature
+        type: string
+      wallet_address:
+        example: 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU
+        type: string
+    type: object
+  auth.LoginWithSolanaWalletResponse:
+    properties:
+      access_token:
+        type: string
+      network:
+        allOf:
+        - $ref: '#/definitions/auth.NetworkType'
+        enum:
+        - mainnet
+        - devnet
+        - testnet
+      refresh_token:
+        type: string
+    type: object
+  auth.LogoutRequest:
+    properties:
+      refresh_token:
+        example: refresh_token_string
+        type: string
+    type: object
+  auth.NetworkType:
+    enum:
+    - mainnet
+    - devnet
+    - testnet
+    type: string
+    x-enum-varnames:
+    - NetworkMainnet
+    - NetworkDevnet
+    - NetworkTestnet
+  auth.RefreshTokenRequest:
+    properties:
+      refresh_token:
+        example: refresh_token_string
+        type: string
+    type: object
+  auth.RefreshTokenResponse:
+    properties:
+      access_token:
+        type: string
+      refresh_token:
+        type: string
+    type: object
+  core.APIMethod:
+    properties:
+      call_price:
+        type: string
+      description:
+        type: string
+      endpoint:
+        type: string
+      method:
+        type: string
+      parameters:
+        items:
+          $ref: '#/definitions/core.MethodParameter'
+        type: array
+      responses:
+        additionalProperties:
+          $ref: '#/definitions/core.MethodResponse'
+        type: object
+      summary:
+        type: string
+      tags:
+        items:
+          type: string
+        type: array
+    type: object
+  core.CheckOwnershipResponse:
+    properties:
+      is_owner:
+        type: boolean
+    type: object
+  core.CreateAPIRequest:
+    properties:
+      auth_header_name:
+        type: string
+      auth_type:
+        type: string
+      auth_value:
+        type: string
+      base_url:
+        type: string
+      description:
+        type: string
+      documentation_url:
+        type: string
+      methods:
+        items:
+          $ref: '#/definitions/core.APIMethod'
+        type: array
+      name:
+        type: string
+      tags:
+        items:
+          type: string
+        type: array
+    type: object
+  core.MethodParameter:
+    properties:
+      default_value:
+        type: string
+      description:
+        type: string
+      in:
+        type: string
+      name:
+        type: string
+      required:
+        type: boolean
+      type:
+        type: string
+    type: object
+  core.MethodResponse:
+    properties:
+      description:
+        type: string
+    type: object
+  core.UpdateAPIRequest:
+    properties:
+      auth_header_name:
+        type: string
+      auth_type:
+        type: string
+      auth_value:
+        type: string
+      base_url:
+        type: string
+      description:
+        type: string
+      documentation_url:
+        type: string
+      methods:
+        items:
+          $ref: '#/definitions/core.APIMethod'
+        type: array
+      name:
+        type: string
+      tags:
+        items:
+          type: string
+        type: array
+    type: object
+  core.apiDetailResponse:
+    properties:
+      auth_header_name:
+        type: string
+      auth_type:
+        type: string
+      auth_value:
+        type: string
+      base_url:
+        type: string
+      created_at:
+        type: string
+      description:
+        type: string
+      documentation_url:
+        type: string
+      id:
+        type: string
+      is_active:
+        type: boolean
+      is_real_owner:
+        type: boolean
+      is_verified:
+        type: boolean
+      methods:
+        items:
+          $ref: '#/definitions/core.apiMethodResponse'
+        type: array
+      name:
+        type: string
+      owner_wallet_id:
+        type: string
+      tags:
+        items:
+          type: string
+        type: array
+      updated_at:
+        type: string
+    type: object
+  core.apiMethodResponse:
+    properties:
+      call_price:
+        type: string
+      created_at:
+        type: string
+      description:
+        type: string
+      endpoint:
+        type: string
+      http_method:
+        type: string
+      id:
+        type: string
+      parameters:
+        items:
+          $ref: '#/definitions/core.methodParameterResponse'
+        type: array
+      payment_info:
+        $ref: '#/definitions/core.paymentInfoResponse'
+      responses:
+        items:
+          $ref: '#/definitions/core.methodResponseResponse'
+        type: array
+      summary:
+        type: string
+      tags:
+        items:
+          type: string
+        type: array
+      updated_at:
+        type: string
+    type: object
+  core.apiResponse:
+    properties:
+      auth_header_name:
+        type: string
+      auth_type:
+        type: string
+      auth_value:
+        type: string
+      base_url:
+        type: string
+      created_at:
+        type: string
+      description:
+        type: string
+      documentation_url:
+        type: string
+      id:
+        type: string
+      is_real_owner:
+        type: boolean
+      name:
+        type: string
+      owner_wallet_id:
+        type: string
+      tags:
+        items:
+          type: string
+        type: array
+      updated_at:
+        type: string
+    type: object
+  core.methodParameterResponse:
+    properties:
+      default_value:
+        type: string
+      description:
+        type: string
+      display_order:
+        type: integer
+      id:
+        type: string
+      in:
+        type: string
+      name:
+        type: string
+      required:
+        type: boolean
+      type:
+        type: string
+    type: object
+  core.methodResponseResponse:
+    properties:
+      description:
+        type: string
+      id:
+        type: string
+      status_code:
+        type: string
+    type: object
+  core.paymentInfoResponse:
+    properties:
+      network:
+        type: string
+      recipient_wallet:
+        type: string
+    type: object
+  utils.Response:
+    properties:
+      data: {}
+      error:
+        type: boolean
+      error_message:
+        type: string
+    type: object
+info:
+  contact: {}
+  description: This is the API documentation for my project.
+  title: My Project API
+  version: "1.0"
+paths:
+  /apikeys:
+    get:
+      consumes:
+      - application/json
+      description: Get all API keys for the authenticated wallet
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  items:
+                    $ref: '#/definitions/apikeys.APIKeyResponse'
+                  type: array
+              type: object
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Get all API keys
+      tags:
+      - API Keys
+    post:
+      consumes:
+      - application/json
+      description: Create a new API key for the authenticated wallet
+      parameters:
+      - description: API key creation data
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/apikeys.CreateAPIKeyRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  $ref: '#/definitions/apikeys.APIKeyResponse'
+              type: object
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Create new API key
+      tags:
+      - API Keys
+  /apikeys/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Delete an API key owned by the authenticated wallet
+      parameters:
+      - description: API Key ID (UUID)
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "204":
+          description: No Content
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Delete API key
+      tags:
+      - API Keys
+  /apikeys/{id}/logs:
+    get:
+      consumes:
+      - application/json
+      description: Get usage logs for a specific API key
+      parameters:
+      - description: API Key ID (UUID)
+        in: path
+        name: id
+        required: true
+        type: string
+      - description: 'Number of items to return (default: 50)'
+        in: query
+        name: limit
+        type: integer
+      - description: 'Number of items to skip (default: 0)'
+        in: query
+        name: offset
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  items:
+                    $ref: '#/definitions/apikeys.APIKeyLogResponse'
+                  type: array
+              type: object
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Get API key usage logs
+      tags:
+      - API Keys
+  /auth/login/wallet:
+    post:
+      consumes:
+      - application/json
+      description: 'Authenticates user by verifying Solana wallet signature. First
+        get nonce from /auth/nonce, sign the message with wallet, then send signature
+        here. Nonce expires in 5 minutes and can only be used once. Network must be
+        one of: mainnet, devnet, testnet'
+      parameters:
+      - description: Wallet address, network, signature (base64), and nonce
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/auth.LoginWithSolanaWalletRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: Successful login. Tokens and network will be in 'data' field
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  $ref: '#/definitions/auth.LoginWithSolanaWalletResponse'
+              type: object
+        "400":
+          description: Invalid request body or missing required fields
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "401":
+          description: Signature verification failed or nonce invalid/expired
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      summary: Login via Solana wallet
+  /auth/logout:
+    post:
+      consumes:
+      - application/json
+      description: Revokes refresh token(s) for the authenticated user. If refresh_token
+        is provided in body, only that token is revoked. Otherwise, all user's refresh
+        tokens are revoked. Requires valid JWT access token in Authorization header.
+      parameters:
+      - description: Optional refresh token to revoke. If not provided, all tokens
+          are revoked.
+        in: body
+        name: body
+        schema:
+          $ref: '#/definitions/auth.LogoutRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: Successfully logged out
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  properties:
+                    message:
+                      type: string
+                  type: object
+              type: object
+        "400":
+          description: Invalid request body
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "401":
+          description: Unauthorized - invalid or missing token
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Logout user
+      tags:
+      - Auth
+  /auth/nonce:
+    get:
+      description: Generates a random nonce for wallet signature verification. Nonce
+        is valid for 5 minutes. Client must sign this nonce and send it with login
+        request. Each nonce can only be used once.
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: Nonce and message to sign. Valid for 5 minutes.
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  properties:
+                    message:
+                      type: string
+                    nonce:
+                      type: string
+                  type: object
+              type: object
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      summary: Get authentication nonce
+      tags:
+      - Auth
+  /auth/refresh:
+    post:
+      consumes:
+      - application/json
+      description: Rotates refresh token and generates new access and refresh tokens.
+        Old refresh token is revoked after successful rotation. Refresh tokens are
+        valid for 7 days.
+      parameters:
+      - description: Refresh token to rotate
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/auth.RefreshTokenRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: New token pair. Old refresh token is revoked.
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  $ref: '#/definitions/auth.RefreshTokenResponse'
+              type: object
+        "400":
+          description: Invalid request body or missing refresh token
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "401":
+          description: Invalid or expired refresh token
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal server error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      summary: Refresh access token
+  /core/apis:
+    get:
+      consumes:
+      - application/json
+      description: Get a paginated list of all APIs ordered by creation date (newest
+        first). Maximum limit is 100 items per request for infinite scroll support
+      parameters:
+      - description: 'Number of items to return (default: 100, max: 100)'
+        in: query
+        name: limit
+        type: integer
+      - description: 'Number of items to skip (default: 0)'
+        in: query
+        name: offset
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  items:
+                    $ref: '#/definitions/core.apiResponse'
+                  type: array
+              type: object
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      summary: Get list of APIs
+      tags:
+      - Core
+    post:
+      consumes:
+      - application/json
+      description: Create a new API entry with the authenticated user as owner
+      parameters:
+      - description: API creation data
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/core.CreateAPIRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  $ref: '#/definitions/core.apiResponse'
+              type: object
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Create new API
+      tags:
+      - Core
+  /core/apis/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Delete an API owned by the authenticated user
+      parameters:
+      - description: API ID (UUID)
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "204":
+          description: No Content
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Delete API
+      tags:
+      - Core
+    get:
+      consumes:
+      - application/json
+      description: Get detailed information about a specific API including all methods,
+        parameters and responses
+      parameters:
+      - description: API ID (UUID)
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  $ref: '#/definitions/core.apiDetailResponse'
+              type: object
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Get API by ID with full details
+      tags:
+      - Core
+    put:
+      consumes:
+      - application/json
+      description: Update an existing API owned by the authenticated user
+      parameters:
+      - description: API ID (UUID)
+        in: path
+        name: id
+        required: true
+        type: string
+      - description: API update data
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/core.UpdateAPIRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  $ref: '#/definitions/core.apiResponse'
+              type: object
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Update API
+      tags:
+      - Core
+  /core/apis/{id}/check-ownership:
+    get:
+      consumes:
+      - application/json
+      description: Check if the authenticated wallet is the owner of the specified
+        API
+      parameters:
+      - description: API ID (UUID)
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  $ref: '#/definitions/core.CheckOwnershipResponse'
+              type: object
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Check if wallet is API owner
+      tags:
+      - Core
+  /core/apis/my:
+    get:
+      consumes:
+      - application/json
+      description: Get all APIs owned by the authenticated user
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            allOf:
+            - $ref: '#/definitions/utils.Response'
+            - properties:
+                data:
+                  items:
+                    $ref: '#/definitions/core.apiResponse'
+                  type: array
+              type: object
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.Response'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/utils.Response'
+      security:
+      - ApiKeyAuth: []
+      summary: Get my APIs
+      tags:
+      - Core
+securityDefinitions:
+  ApiKeyAuth:
+    in: header
+    name: Authorization
+    type: apiKey
+swagger: "2.0"
